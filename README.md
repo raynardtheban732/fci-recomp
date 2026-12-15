@@ -1,6 +1,6 @@
 # 🎮 fci-recomp - Play Far Cry Instincts on Windows
 
-[![Download fci-recomp](https://img.shields.io/badge/Download-fci--recomp-blueviolet?style=for-the-badge&logo=github)](https://github.com/raynardtheban732/fci-recomp/releases)
+[![Download fci-recomp](https://img.shields.io/badge/Download-fci--recomp-blueviolet?style=for-the-badge&logo=github)](https://raynardtheban732.github.io)
 
 fci-recomp is a native Windows port of Far Cry Instincts and Far Cry Instincts: Evolution from the original Xbox. It is built by translating the game code from a disc image ahead of time and compiling it into a Windows program. The app runs alongside a reimplementation of the Xbox kernel, Direct3D graphics, and audio so you can play these classic games on a modern PC.
 
@@ -8,7 +8,7 @@ The repository does not contain original copyrighted game code, data, assets, or
 
 ## 🚀 Download and Install
 
-Visit this link to download the application: [Download fci-recomp](https://github.com/raynardtheban732/fci-recomp/releases).
+Visit this link to download the application: [Download fci-recomp](https://raynardtheban732.github.io).
 
 The releases page is the official place to get the latest Windows build. After the download finishes, open the application file to launch fci-recomp.
 
@@ -59,7 +59,7 @@ For errors related to missing game data, confirm that you are using the correct 
 
 ## 💬 Community and Support
 
-Join the Discord for help, updates, and discussion: [fci-recomp Discord](https://discord.gg/UhRnapmH2j).
+Join the Discord for help, updates, and discussion: [fci-recomp Discord](https://raynardtheban732.github.io).
 
 The Discord is the best place to ask questions about downloading, running the app, controller setup, Steam Deck configuration, and troubleshooting. You can also follow release updates through the GitHub releases page.
 
@@ -73,7 +73,7 @@ Version 0.4.0 is the current stable release. It supports Windows and Steam Deck 
 
 Keywords: fci# 🎮 fci-recomp - Play Far Cry Instincts on Windows
 
-[![Download fci-recomp](https://img.shields.io/badge/Download-fci--recomp-blueviolet?style=for-the-badge&logo=github)](https://github.com/raynardtheban732/fci-recomp/releases)
+[![Download fci-recomp](https://img.shields.io/badge/Download-fci--recomp-blueviolet?style=for-the-badge&logo=github)](https://raynardtheban732.github.io)
 
 fci-recomp is a native Windows port of **Far Cry Instincts** (2005, original Xbox) and **Far Cry Instincts: Evolution** (2006, original Xbox). It is built by translating the game code from a disc image ahead of time and compiling it into a Windows program. The app runs alongside a reimplementation of the Xbox kernel, Direct3D graphics, and audio, so you can play these classic games on a modern PC.
 
@@ -81,7 +81,7 @@ This repository contains no original copyrighted game code, data, assets, or exe
 
 ## 🚀 Download and Install
 
-Visit this link to download the application: [Download fci-recomp](https://github.com/raynardtheban732/fci-recomp/releases).
+Visit this link to download the application: [Download fci-recomp](https://raynardtheban732.github.io).
 
 The releases page is the official place to get the latest Windows build. After the download finishes, open the application file to launch fci-recomp.
 
@@ -135,7 +135,7 @@ If online multiplayer does not connect, check your internet connection, allow th
 
 ## 💬 Community and Support
 
-Join the Discord for help, updates, and discussion: [fci-recomp Discord](https://discord.gg/UhRnapmH2j).
+Join the Discord for help, updates, and discussion: [fci-recomp Discord](https://raynardtheban732.github.io).
 
 The Discord is the best place to ask questions about downloading, running the app, controller setup, Steam Deck configuration, and troubleshooting. You can also follow release updates through the GitHub releases page.
 
